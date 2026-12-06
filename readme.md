@@ -2,7 +2,7 @@ ICH (Itsuki's Chat Hub) - All 19 official launchers + launcher code and download
 
 Wait ~1.5-5 seconds to load the cloak properly (New versions only)! - **LAUNCHERS BELOW**
 
-EASY links:
+EASY links: [use in a code runner if you use the "download" option]
 
 [Download - Github](https://github.com/AniItsukiCoded/backups/blob/main/(USE)%20-%20Launcher%20Loader.html)
 
