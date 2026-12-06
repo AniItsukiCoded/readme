@@ -6,7 +6,15 @@ EASY links:
 
 [Download - Github](https://github.com/AniItsukiCoded/backups/blob/main/(USE)%20-%20Launcher%20Loader.html)
 
-p5js: (Status: Blocked (Again))
+Onecompiler: (NEW)
+
+[Launcher 1](https://onecompiler.com/html/457n2fx37)
+
+liveweave: (NEW) - Refresh to load code
+
+[Launcher 1](https://liveweave.com/6soIe7)
+
+p5js:
 
 [Launcher 1](https://editor.p5js.org/AniItsuki/sketches/mYFtQwQgD)
 
@@ -14,21 +22,8 @@ p5js: (Status: Blocked (Again))
 
 [Launcher 3](https://editor.p5js.org/AniItsuki/full/1prpxaC-R)
 
-Codepen: (NEW)
-
+Codepen:
 [Launcher 1](https://cdpn.io/ItsukiCoded/fullpage/EaWONEa)
-
-Onecompiler: (NEW)
-
-[Launcher 1](https://onecompiler.com/html/457n2fx37)
-
-[Launcher 2](https://onecompiler.com/html/457n2j96e)
-
-[Launcher 3](https://onecompiler.com/html/457n2k75r)
-
-liveweave: (NEW) - Refresh to load code
-
-[Launcher 1](https://liveweave.com/6soIe7)
 
 Data Urls: (Launcher out of date but still WORKS, most likley BLOCKED!)
 
